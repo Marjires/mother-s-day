@@ -1,7 +1,7 @@
 import qrcode
 
 # YOUR WEBSITE LINK
-my_link = "https://marjires.github.io/mothers-day/"
+my_link = "https://marjires.github.io/mother-s-day/"
 
 # CREATE QR
 qr = qrcode.QRCode(
